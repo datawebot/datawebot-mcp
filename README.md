@@ -4,6 +4,8 @@
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_datawebot-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=datawebot&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.datawebot.com%2Fmcp%22%7D)
 [![Add to LM Studio](https://files.lmstudio.ai/deeplink/mcp-install-dark.svg)](https://lmstudio.ai/install-mcp?name=datawebot&config=eyJ1cmwiOiJodHRwczovL21jcC5kYXRhd2Vib3QuY29tL21jcCJ9)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-datawebot-datawebot-mcp-1616c30e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-datawebot-datawebot-mcp-1616c30e)
+
 Ask your agent who sells it and for how much. datawebot finds a product in online shops around the world and returns every seller's price with a direct link, in seconds.
 
 - **Server URL:** `https://mcp.datawebot.com/mcp` (remote, streamable HTTP)
