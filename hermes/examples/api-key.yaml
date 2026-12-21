@@ -1,0 +1,7 @@
+# Only needed to switch back from OAuth. Set DATAWEBOT_API_KEY in this profile first.
+mcp_servers:
+  datawebot:
+    url: https://mcp.datawebot.com/mcp
+    strict_redirect_headers: true
+    headers:
+      Authorization: "Bearer ${DATAWEBOT_API_KEY}"

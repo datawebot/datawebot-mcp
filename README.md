@@ -10,7 +10,7 @@ Ask your agent who sells it and for how much. datawebot finds a product in onlin
 - **Sign-in:** free, by email approval. No password, no card. OAuth 2.1 per the MCP authorization spec, or an API key (see [Authentication](#authentication)).
 - **Website:** [datawebot.com](https://www.datawebot.com/?utm_source=github&utm_medium=listing&utm_campaign=mcp-repo) · [Docs for agents](https://www.datawebot.com/docs/agents?utm_source=github&utm_medium=listing&utm_campaign=mcp-repo)
 
-This repository holds the public connection details, the MCP Registry entry (`server.json`), the Cursor plugin manifest (`.cursor-plugin/plugin.json`, `mcp.json`), the Claude Code plugin (`.claude-plugin/`, `.mcp.json`), the Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`), an agent skill (`skills/datawebot/SKILL.md`), agent install notes (`llms-install.md`) and working examples. The server itself is hosted; there is nothing to install.
+This repository holds the public connection details, the MCP Registry entry (`server.json`), the Cursor plugin manifest (`.cursor-plugin/plugin.json`, `mcp.json`), the Claude Code plugin (`.claude-plugin/`, `.mcp.json`), the Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`), the Hermes Agent plugin (`hermes/`), an agent skill (`skills/datawebot/SKILL.md`), agent install notes (`llms-install.md`) and working examples. The server itself is hosted; there is nothing to install.
 
 ## What it can do today
 
