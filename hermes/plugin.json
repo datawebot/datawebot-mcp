@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "datawebot",
+  "version": "1.0.0",
+  "description": "Ecommerce product data for Hermes: search products for sale on the shop you choose, read one product's details, and list every seller's price with a direct link, through datawebot's hosted MCP server.",
+  "author": {
+    "name": "datawebot",
+    "url": "https://www.datawebot.com"
+  },
+  "repository": "https://github.com/datawebot/datawebot-mcp",
+  "homepage": "https://www.datawebot.com/docs/agents",
+  "license": "MIT",
+  "keywords": ["datawebot", "ecommerce", "products", "prices", "shopping", "amazon", "shopify", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "datawebot": {
+          "costs": {
+            "search_products": { "credits": [5, 25], "note": "5 on one shop by default, 25 across shops; some shops cost more (check_site)" },
+            "get_product": { "credits": 1, "note": "1 by default; some shops cost more (check_site)" }
+          },
+          "spend_limit": 100,
+          "cost_unit": "credits"
+        }
+      }
+    }
+  }
+}

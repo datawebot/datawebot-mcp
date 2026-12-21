@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "datawebot": {
+      "type": "streamable-http",
+      "url": "https://mcp.datawebot.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DATAWEBOT_API_KEY}"
+      }
+    }
+  }
+}
